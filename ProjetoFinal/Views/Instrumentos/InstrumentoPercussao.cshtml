@@ -1,226 +1,323 @@
-﻿
-@{
+﻿@{
     ViewData["Title"] = ViewData["NomeInstrumento"] ?? "Instrumento de Percussão";
+
+    var nome = ViewData["NomeInstrumento"]?.ToString();
+    var descricao = ViewData["DescricaoInstrumento"]?.ToString();
+    var detalhe1 = ViewData["Detalhe1"]?.ToString();
+    var detalhe2 = ViewData["Detalhe2"]?.ToString();
+    var detalhe3 = ViewData["Detalhe3"]?.ToString();
 }
 
-<div class="instrumento-page percussao-page">
+<div class="percussao-instrumento-page">
 
-    <a asp-controller="Instrumentos" asp-action="Percussao" class="voltar-categoria">
+    <a asp-controller="Instrumentos" asp-action="Percussao" class="percussao-voltar">
         ← Voltar para Percussão
     </a>
 
-    <section class="instrumento-hero">
-        <div class="instrumento-hero-content">
-            <span class="instrumento-tag">EAGLE IM • PERCUSSÃO</span>
-            <h1>@ViewData["NomeInstrumento"]</h1>
-            <p>@ViewData["DescricaoInstrumento"]</p>
+    <section class="percussao-hero">
 
-            <a href="#detalhes" class="instrumento-btn">
-                Conheça os instrumentos
+        <div class="percussao-hero-content">
+            <span class="percussao-tag">EAGLE IM • PERCUSSÃO</span>
+
+            <h1>Conheça seu <span>@nome</span></h1>
+
+            <p>@descricao</p>
+
+            <a href="#conheca-instrumento" class="percussao-btn">
+                Conheça o instrumento
             </a>
         </div>
+
+        <div class="percussao-hero-symbol">
+            ♫
+        </div>
+
     </section>
 
-    <section class="instrumento-intro" id="detalhes">
-        <span class="instrumento-subtitle">RITMO E EXPRESSÃO</span>
-        <h2>Descubra o universo da percussão</h2>
+    <section class="percussao-intro" id="conheca-instrumento">
+
+        <span class="percussao-subtitle">RITMO E EXPRESSÃO</span>
+
+        <h2>Explore o universo da percussão</h2>
+
         <p>
             Os instrumentos de percussão são responsáveis por criar ritmos,
-            marcar o tempo e dar personalidade às músicas. Eles estão presentes
-            em diversos gêneros e culturas musicais.
+            marcar o tempo e dar personalidade às músicas. Presentes em
+            diferentes culturas e estilos musicais, eles oferecem uma grande
+            variedade de sons e possibilidades de expressão.
         </p>
+
     </section>
 
-    <section class="instrumento-detalhes">
-        <div class="detalhe-card">
-            <span>01</span>
+    <section class="percussao-detalhes">
+
+        <div class="percussao-card">
+            <span class="percussao-card-number">01</span>
             <h3>Características</h3>
-            <p>@ViewData["Detalhe1"]</p>
+            <p>@detalhe1</p>
         </div>
 
-        <div class="detalhe-card">
-            <span>02</span>
+        <div class="percussao-card">
+            <span class="percussao-card-number">02</span>
             <h3>Sonoridade</h3>
-            <p>@ViewData["Detalhe2"]</p>
+            <p>@detalhe2</p>
         </div>
 
-        <div class="detalhe-card">
-            <span>03</span>
+        <div class="percussao-card">
+            <span class="percussao-card-number">03</span>
             <h3>Utilização</h3>
-            <p>@ViewData["Detalhe3"]</p>
+            <p>@detalhe3</p>
         </div>
+
     </section>
 
-    <section class="instrumento-highlight">
+    <section class="percussao-highlight">
+
         <span>EAGLE IM</span>
+
         <h2>Todo grande som começa com um ritmo.</h2>
-        <p>Explore instrumentos que dão vida e movimento à música.</p>
+
+        <p>
+            Cada batida cria uma nova possibilidade de expressão,
+            movimento e conexão através da música.
+        </p>
+
+        <a asp-controller="Instrumentos" asp-action="Percussao">
+            Explorar categoria →
+        </a>
+
     </section>
 
 </div>
 
 <style>
-    .percussao-page {
+
+    .percussao-instrumento-page {
         color: #fff;
-        padding: 25px 35px 60px;
+        padding: 25px 35px 65px;
     }
 
-    .percussao-page .voltar-categoria {
+    .percussao-voltar {
         display: inline-block;
-        color: #c026ff;
+        color: #c084fc;
         text-decoration: none;
-        font-weight: 600;
+        font-weight: 700;
         margin-bottom: 25px;
         transition: .3s;
     }
 
-    .percussao-page .voltar-categoria:hover {
-        color: #fff;
-        transform: translateX(-4px);
-    }
+        .percussao-voltar:hover {
+            color: #fff;
+            transform: translateX(-4px);
+        }
 
-    .percussao-page .instrumento-hero {
-        min-height: 350px;
-        display: flex;
+    .percussao-hero {
+        min-height: 390px;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
         align-items: center;
+        gap: 30px;
         padding: 55px;
-        border-radius: 22px;
-        background: linear-gradient(120deg, #24100d, #6b2b35, #1e1018);
-        border: 1px solid #a54565;
-        box-shadow: 0 0 30px #8b2be225;
+        border-radius: 24px;
+        background: radial-gradient(circle at 85% 50%, #57258c55, transparent 35%), linear-gradient(120deg, #080808, #171020, #241237);
+        border: 1px solid #63358b;
+        box-shadow: 0 0 35px #8b2be220;
+        overflow: hidden;
     }
 
-    .percussao-page .instrumento-hero-content {
-        max-width: 650px;
+    .percussao-hero-content {
+        max-width: 680px;
     }
 
-    .percussao-page .instrumento-tag,
-    .percussao-page .instrumento-highlight span {
-        color: #e69bb5;
+    .percussao-tag,
+    .percussao-highlight span {
+        color: #c084fc;
         font-size: 12px;
         font-weight: 800;
         letter-spacing: 3px;
     }
 
-    .percussao-page .instrumento-hero h1 {
-        font-size: clamp(38px, 6vw, 65px);
+    .percussao-hero h1 {
+        font-size: clamp(38px, 5vw, 62px);
         font-weight: 900;
-        margin: 15px 0;
+        line-height: 1.15;
+        margin: 18px 0;
     }
 
-    .percussao-page .instrumento-hero p {
-        color: #e0cbd0;
+        .percussao-hero h1 span {
+            color: #c084fc;
+        }
+
+    .percussao-hero p {
+        color: #c4bdca;
         font-size: 16px;
         line-height: 1.8;
     }
 
-    .percussao-page .instrumento-btn {
+    .percussao-btn {
         display: inline-block;
-        margin-top: 20px;
-        padding: 13px 25px;
+        margin-top: 22px;
+        padding: 14px 27px;
         border-radius: 9px;
-        background: #a855f7;
+        background: #8b2be2;
         color: #fff;
         text-decoration: none;
-        font-weight: 700;
+        font-weight: 800;
         transition: .3s;
     }
 
-    .percussao-page .instrumento-btn:hover {
-        background: #c026ff;
-        transform: translateY(-3px);
+        .percussao-btn:hover {
+            background: #a855f7;
+            color: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px #a855f744;
+        }
+
+    .percussao-hero-symbol {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: clamp(130px, 18vw, 230px);
+        color: #b76af0;
+        opacity: .85;
+        text-shadow: 0 0 45px #a855f766;
     }
 
-    .percussao-page .instrumento-intro {
-        max-width: 750px;
-        margin: 65px auto 40px;
+    .percussao-intro {
+        max-width: 780px;
+        margin: 75px auto 50px;
         text-align: center;
     }
 
-    .percussao-page .instrumento-subtitle {
-        color: #d46b9c;
+    .percussao-subtitle {
+        color: #c084fc;
         font-size: 12px;
         font-weight: 800;
         letter-spacing: 3px;
     }
 
-    .percussao-page .instrumento-intro h2 {
-        font-size: 30px;
-        margin: 12px 0;
+    .percussao-intro h2 {
+        font-size: 32px;
+        font-weight: 850;
+        margin: 15px 0;
     }
 
-    .percussao-page .instrumento-intro p {
+    .percussao-intro p {
         color: #aaa;
-        line-height: 1.8;
+        font-size: 15px;
+        line-height: 1.9;
     }
 
-    .percussao-page .instrumento-detalhes {
+    .percussao-detalhes {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 22px;
         margin-top: 35px;
     }
 
-    .percussao-page .detalhe-card {
-        padding: 30px;
-        background: #111;
-        border: 1px solid #3d252d;
-        border-radius: 16px;
+    .percussao-card {
+        padding: 32px;
+        background: linear-gradient(145deg, #15121a, #0c0c0c);
+        border: 1px solid #30203d;
+        border-radius: 18px;
         transition: .3s;
     }
 
-    .percussao-page .detalhe-card:hover {
-        border-color: #c05a88;
-        transform: translateY(-5px);
-    }
-
-    .percussao-page .detalhe-card span {
-        color: #d46b9c;
-        font-size: 13px;
-        font-weight: 800;
-    }
-
-    .percussao-page .detalhe-card h3 {
-        margin: 15px 0 10px;
-        font-size: 20px;
-    }
-
-    .percussao-page .detalhe-card p {
-        color: #aaa;
-        line-height: 1.7;
-    }
-
-    .percussao-page .instrumento-highlight {
-        margin-top: 55px;
-        padding: 45px 25px;
-        text-align: center;
-        border-radius: 18px;
-        background: linear-gradient(120deg, #351722, #642b43);
-        border: 1px solid #86415d;
-    }
-
-    .percussao-page .instrumento-highlight h2 {
-        margin: 12px 0;
-        font-size: 27px;
-    }
-
-    .percussao-page .instrumento-highlight p {
-        color: #e0cbd0;
-    }
-
-    @@media (max-width: 800px) {
-        .percussao-page .instrumento-detalhes {
-            grid-template-columns: 1fr;
+        .percussao-card:hover {
+            transform: translateY(-6px);
+            border-color: #a855f7;
+            box-shadow: 0 10px 30px #8b2be222;
         }
 
-        .percussao-page .instrumento-hero {
-            padding: 35px 25px;
+    .percussao-card-number {
+        color: #c084fc;
+        font-size: 13px;
+        font-weight: 900;
+        letter-spacing: 2px;
+    }
+
+    .percussao-card h3 {
+        font-size: 20px;
+        font-weight: 800;
+        margin: 17px 0 12px;
+    }
+
+    .percussao-card p {
+        color: #aaa;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .percussao-highlight {
+        margin-top: 65px;
+        padding: 50px 25px;
+        text-align: center;
+        border-radius: 20px;
+        background: radial-gradient(circle at 50% 0%, #8b2be233, transparent 65%), linear-gradient(120deg, #15101d, #241333);
+        border: 1px solid #63358b;
+    }
+
+        .percussao-highlight h2 {
+            font-size: 29px;
+            font-weight: 850;
+            margin: 15px 0;
+        }
+
+        .percussao-highlight p {
+            color: #c4bdca;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .percussao-highlight a {
+            display: inline-block;
+            color: #fff;
+            background: #8b2be2;
+            padding: 12px 24px;
+            border-radius: 9px;
+            text-decoration: none;
+            font-weight: 800;
+            transition: .3s;
+        }
+
+            .percussao-highlight a:hover {
+                background: #a855f7;
+                transform: translateY(-3px);
+            }
+
+    @@media (max-width: 850px) {
+
+        .percussao-hero {
+            grid-template-columns: 1fr;
+            padding: 40px 30px;
+        }
+
+        .percussao-hero-symbol {
+            display: none;
+        }
+
+        .percussao-detalhes {
+            grid-template-columns: 1fr;
         }
     }
 
     @@media (max-width: 500px) {
-        .percussao-page {
+
+        .percussao-instrumento-page {
             padding: 20px 15px 40px;
         }
+
+        .percussao-hero {
+            padding: 30px 22px;
+        }
+
+        .percussao-intro h2 {
+            font-size: 26px;
+        }
+
+        .percussao-highlight h2 {
+            font-size: 24px;
+        }
     }
+
 </style>

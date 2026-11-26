@@ -1,226 +1,323 @@
-﻿
-@{
+﻿@{
     ViewData["Title"] = ViewData["NomeInstrumento"] ?? "Instrumento de Teclas";
+
+    var nome = ViewData["NomeInstrumento"]?.ToString();
+    var descricao = ViewData["DescricaoInstrumento"]?.ToString();
+    var detalhe1 = ViewData["Detalhe1"]?.ToString();
+    var detalhe2 = ViewData["Detalhe2"]?.ToString();
+    var detalhe3 = ViewData["Detalhe3"]?.ToString();
 }
 
-<div class="instrumento-page teclas-page">
+<div class="teclas-instrumento-page">
 
-    <a asp-controller="Instrumentos" asp-action="Teclas" class="voltar-categoria">
+    <a asp-controller="Instrumentos" asp-action="Teclas" class="teclas-voltar">
         ← Voltar para Teclas
     </a>
 
-    <section class="instrumento-hero">
-        <div class="instrumento-hero-content">
-            <span class="instrumento-tag">EAGLE IM • TECLAS</span>
-            <h1>@ViewData["NomeInstrumento"]</h1>
-            <p>@ViewData["DescricaoInstrumento"]</p>
+    <section class="teclas-hero">
 
-            <a href="#detalhes" class="instrumento-btn">
-                Conheça os instrumentos
+        <div class="teclas-hero-content">
+            <span class="teclas-tag">EAGLE IM • TECLAS</span>
+
+            <h1>Conheça seu <span>@nome</span></h1>
+
+            <p>@descricao</p>
+
+            <a href="#conheca-instrumento" class="teclas-btn">
+                Conheça o instrumento
             </a>
         </div>
+
+        <div class="teclas-hero-symbol">
+            ♫
+        </div>
+
     </section>
 
-    <section class="instrumento-intro" id="detalhes">
-        <span class="instrumento-subtitle">CRIATIVIDADE E HARMONIA</span>
-        <h2>Explore o mundo das teclas</h2>
+    <section class="teclas-intro" id="conheca-instrumento">
+
+        <span class="teclas-subtitle">CRIATIVIDADE E HARMONIA</span>
+
+        <h2>Explore o universo do @nome</h2>
+
         <p>
-            Os instrumentos de teclas permitem explorar diferentes estilos,
-            timbres e possibilidades musicais, sendo utilizados em apresentações,
-            composições e produções musicais.
+            Os instrumentos de teclas oferecem uma enorme variedade de
+            possibilidades musicais, permitindo explorar diferentes estilos,
+            timbres e sonoridades. Presentes em apresentações, composições
+            e produções musicais, são instrumentos versáteis e expressivos.
         </p>
+
     </section>
 
-    <section class="instrumento-detalhes">
-        <div class="detalhe-card">
-            <span>01</span>
+    <section class="teclas-detalhes">
+
+        <div class="teclas-card">
+            <span class="teclas-card-number">01</span>
             <h3>Características</h3>
-            <p>@ViewData["Detalhe1"]</p>
+            <p>@detalhe1</p>
         </div>
 
-        <div class="detalhe-card">
-            <span>02</span>
+        <div class="teclas-card">
+            <span class="teclas-card-number">02</span>
             <h3>Sonoridade</h3>
-            <p>@ViewData["Detalhe2"]</p>
+            <p>@detalhe2</p>
         </div>
 
-        <div class="detalhe-card">
-            <span>03</span>
+        <div class="teclas-card">
+            <span class="teclas-card-number">03</span>
             <h3>Utilização</h3>
-            <p>@ViewData["Detalhe3"]</p>
+            <p>@detalhe3</p>
         </div>
+
     </section>
 
-    <section class="instrumento-highlight">
+    <section class="teclas-highlight">
+
         <span>EAGLE IM</span>
+
         <h2>Transforme ideias em música.</h2>
-        <p>Encontre novas possibilidades para expressar sua criatividade.</p>
+
+        <p>
+            Cada tecla representa uma nova possibilidade de expressão,
+            criatividade e descoberta musical.
+        </p>
+
+        <a asp-controller="Instrumentos" asp-action="Teclas">
+            Explorar categoria →
+        </a>
+
     </section>
 
 </div>
 
 <style>
-    .teclas-page {
+
+    .teclas-instrumento-page {
         color: #fff;
-        padding: 25px 35px 60px;
+        padding: 25px 35px 65px;
     }
 
-    .teclas-page .voltar-categoria {
+    .teclas-voltar {
         display: inline-block;
-        color: #c026ff;
+        color: #c084fc;
         text-decoration: none;
-        font-weight: 600;
+        font-weight: 700;
         margin-bottom: 25px;
         transition: .3s;
     }
 
-    .teclas-page .voltar-categoria:hover {
-        color: #fff;
-        transform: translateX(-4px);
-    }
+        .teclas-voltar:hover {
+            color: #fff;
+            transform: translateX(-4px);
+        }
 
-    .teclas-page .instrumento-hero {
-        min-height: 350px;
-        display: flex;
+    .teclas-hero {
+        min-height: 390px;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
         align-items: center;
+        gap: 30px;
         padding: 55px;
-        border-radius: 22px;
-        background: linear-gradient(120deg, #100d25, #35216b, #17102c);
-        border: 1px solid #6544a5;
-        box-shadow: 0 0 30px #8b2be225;
+        border-radius: 24px;
+        background: radial-gradient(circle at 85% 50%, #57258c55, transparent 35%), linear-gradient(120deg, #080808, #171020, #241237);
+        border: 1px solid #63358b;
+        box-shadow: 0 0 35px #8b2be220;
+        overflow: hidden;
     }
 
-    .teclas-page .instrumento-hero-content {
-        max-width: 650px;
+    .teclas-hero-content {
+        max-width: 680px;
     }
 
-    .teclas-page .instrumento-tag,
-    .teclas-page .instrumento-highlight span {
-        color: #d58aff;
+    .teclas-tag,
+    .teclas-highlight span {
+        color: #c084fc;
         font-size: 12px;
         font-weight: 800;
         letter-spacing: 3px;
     }
 
-    .teclas-page .instrumento-hero h1 {
-        font-size: clamp(38px, 6vw, 65px);
+    .teclas-hero h1 {
+        font-size: clamp(38px, 5vw, 62px);
         font-weight: 900;
-        margin: 15px 0;
+        line-height: 1.15;
+        margin: 18px 0;
     }
 
-    .teclas-page .instrumento-hero p {
-        color: #d2c5dc;
+        .teclas-hero h1 span {
+            color: #c084fc;
+        }
+
+    .teclas-hero p {
+        color: #c4bdca;
         font-size: 16px;
         line-height: 1.8;
     }
 
-    .teclas-page .instrumento-btn {
+    .teclas-btn {
         display: inline-block;
-        margin-top: 20px;
-        padding: 13px 25px;
+        margin-top: 22px;
+        padding: 14px 27px;
         border-radius: 9px;
-        background: #a855f7;
+        background: #8b2be2;
         color: #fff;
         text-decoration: none;
-        font-weight: 700;
+        font-weight: 800;
         transition: .3s;
     }
 
-    .teclas-page .instrumento-btn:hover {
-        background: #c026ff;
-        transform: translateY(-3px);
+        .teclas-btn:hover {
+            background: #a855f7;
+            color: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px #a855f744;
+        }
+
+    .teclas-hero-symbol {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: clamp(130px, 18vw, 230px);
+        color: #b76af0;
+        opacity: .85;
+        text-shadow: 0 0 45px #a855f766;
     }
 
-    .teclas-page .instrumento-intro {
-        max-width: 750px;
-        margin: 65px auto 40px;
+    .teclas-intro {
+        max-width: 780px;
+        margin: 75px auto 50px;
         text-align: center;
     }
 
-    .teclas-page .instrumento-subtitle {
-        color: #c026ff;
+    .teclas-subtitle {
+        color: #c084fc;
         font-size: 12px;
         font-weight: 800;
         letter-spacing: 3px;
     }
 
-    .teclas-page .instrumento-intro h2 {
-        font-size: 30px;
-        margin: 12px 0;
+    .teclas-intro h2 {
+        font-size: 32px;
+        font-weight: 850;
+        margin: 15px 0;
     }
 
-    .teclas-page .instrumento-intro p {
+    .teclas-intro p {
         color: #aaa;
-        line-height: 1.8;
+        font-size: 15px;
+        line-height: 1.9;
     }
 
-    .teclas-page .instrumento-detalhes {
+    .teclas-detalhes {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 22px;
         margin-top: 35px;
     }
 
-    .teclas-page .detalhe-card {
-        padding: 30px;
-        background: #111;
+    .teclas-card {
+        padding: 32px;
+        background: linear-gradient(145deg, #15121a, #0c0c0c);
         border: 1px solid #30203d;
-        border-radius: 16px;
+        border-radius: 18px;
         transition: .3s;
     }
 
-    .teclas-page .detalhe-card:hover {
-        border-color: #a855f7;
-        transform: translateY(-5px);
-    }
-
-    .teclas-page .detalhe-card span {
-        color: #c026ff;
-        font-size: 13px;
-        font-weight: 800;
-    }
-
-    .teclas-page .detalhe-card h3 {
-        margin: 15px 0 10px;
-        font-size: 20px;
-    }
-
-    .teclas-page .detalhe-card p {
-        color: #aaa;
-        line-height: 1.7;
-    }
-
-    .teclas-page .instrumento-highlight {
-        margin-top: 55px;
-        padding: 45px 25px;
-        text-align: center;
-        border-radius: 18px;
-        background: linear-gradient(120deg, #20183d, #39216b);
-        border: 1px solid #6544a5;
-    }
-
-    .teclas-page .instrumento-highlight h2 {
-        margin: 12px 0;
-        font-size: 27px;
-    }
-
-    .teclas-page .instrumento-highlight p {
-        color: #d0c2d8;
-    }
-
-    @@media (max-width: 800px) {
-        .teclas-page .instrumento-detalhes {
-            grid-template-columns: 1fr;
+        .teclas-card:hover {
+            transform: translateY(-6px);
+            border-color: #a855f7;
+            box-shadow: 0 10px 30px #8b2be222;
         }
 
-        .teclas-page .instrumento-hero {
-            padding: 35px 25px;
+    .teclas-card-number {
+        color: #c084fc;
+        font-size: 13px;
+        font-weight: 900;
+        letter-spacing: 2px;
+    }
+
+    .teclas-card h3 {
+        font-size: 20px;
+        font-weight: 800;
+        margin: 17px 0 12px;
+    }
+
+    .teclas-card p {
+        color: #aaa;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .teclas-highlight {
+        margin-top: 65px;
+        padding: 50px 25px;
+        text-align: center;
+        border-radius: 20px;
+        background: radial-gradient(circle at 50% 0%, #8b2be233, transparent 65%), linear-gradient(120deg, #15101d, #241333);
+        border: 1px solid #63358b;
+    }
+
+        .teclas-highlight h2 {
+            font-size: 29px;
+            font-weight: 850;
+            margin: 15px 0;
+        }
+
+        .teclas-highlight p {
+            color: #c4bdca;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .teclas-highlight a {
+            display: inline-block;
+            color: #fff;
+            background: #8b2be2;
+            padding: 12px 24px;
+            border-radius: 9px;
+            text-decoration: none;
+            font-weight: 800;
+            transition: .3s;
+        }
+
+            .teclas-highlight a:hover {
+                background: #a855f7;
+                transform: translateY(-3px);
+            }
+
+    @@media (max-width: 850px) {
+
+        .teclas-hero {
+            grid-template-columns: 1fr;
+            padding: 40px 30px;
+        }
+
+        .teclas-hero-symbol {
+            display: none;
+        }
+
+        .teclas-detalhes {
+            grid-template-columns: 1fr;
         }
     }
 
     @@media (max-width: 500px) {
-        .teclas-page {
+
+        .teclas-instrumento-page {
             padding: 20px 15px 40px;
         }
+
+        .teclas-hero {
+            padding: 30px 22px;
+        }
+
+        .teclas-intro h2 {
+            font-size: 26px;
+        }
+
+        .teclas-highlight h2 {
+            font-size: 24px;
+        }
     }
+
 </style>

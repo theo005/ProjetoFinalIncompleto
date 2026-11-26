@@ -1,17 +1,18 @@
-﻿namespace ProjetoFinal.Models
+﻿
+namespace ProjetoFinal.Models
 {
     public class Instrumento
     {
         public Guid Id { get; set; }
 
-        public string Nome { get; set; }
+        public string Nome { get; set; } = string.Empty;
 
-        public double Preco { get; set; }
+        public decimal Preco { get; set; }
 
-        public string Tipo { get; set; }
+        public string Tipo { get; set; } = string.Empty;
 
-        public string Marca { get; set; }
+        public string Marca { get; set; } = string.Empty;
 
-        public string Descricao { get; set; }
+        public string Descricao { get; set; } = string.Empty;
     }
 }

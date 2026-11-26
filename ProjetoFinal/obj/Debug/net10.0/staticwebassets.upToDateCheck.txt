@@ -1,7 +1,8 @@
-wwwroot\css\Register.css
-wwwroot\css\Login.css
-wwwroot\css\site.css
+wwwroot\css\Admin.css
 wwwroot\css\Home.css
+wwwroot\css\Login.css
+wwwroot\css\Register.css
+wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\img\FormasPagamento.png
 wwwroot\img\imgCarrousel.jpeg
@@ -69,7 +70,6 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
-wwwroot\css\Admin.css
 C:\Users\43100827856\Desktop\Projetofinal\ProjetoFinal\wwwroot\css\Register.css
 C:\Users\43100827856\Desktop\Projetofinal\ProjetoFinal\wwwroot\css\Login.css
 C:\Users\43100827856\Desktop\Projetofinal\ProjetoFinal\wwwroot\lib\jquery\LICENSE.txt

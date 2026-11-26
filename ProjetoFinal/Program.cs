@@ -2,6 +2,7 @@
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using ProjetoFinal.Data;
+using ProjetoFinal.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -30,6 +31,18 @@ builder.Services.AddDefaultIdentity<IdentityUser>(options =>
 .AddEntityFrameworkStores<ApplicationDbContext>();
 
 builder.Services.AddControllersWithViews();
+
+builder.Services.AddHttpClient<ApiService>(client =>
+{
+    client.BaseAddress = new Uri("https://localhost:7140/api/");
+});
+
+builder.Services.AddHttpClient("API", client =>
+{
+    client.BaseAddress = new Uri("https://localhost:7140/api/");
+});
+
+builder.Services.AddSingleton<ApiTokenService>();
 
 // ==========================================
 // CONSTRUÇÃO DA APLICAÇÃO

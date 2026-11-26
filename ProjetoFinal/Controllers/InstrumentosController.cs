@@ -1,23 +1,47 @@
-﻿
+﻿using ProjetoFinal.Models;
+using System.Net.Http;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using ProjetoFinal.Models;
+using ProjetoFinal.Services;
 
 namespace ProjetoFinal.Controllers
 {
     public class InstrumentosController : Controller
     {
-        private readonly HttpClient _httpClient;
+        private readonly ApiService _apiService;
 
-        public InstrumentosController()
+        public InstrumentosController(ApiService apiService)
         {
-            _httpClient = new HttpClient();
-            _httpClient.BaseAddress = new Uri("https://localhost:7140/api/");
+            _apiService = apiService;
         }
 
-        public IActionResult Index()
+
+        public async Task<IActionResult> Index()
         {
-            return View();
+            try
+            {
+                var resultado = await _apiService
+                    .GetAsync<PaginadoDTO<InstrumentoDTO>>("Instrumentos");
+
+                if (resultado == null)
+                {
+                    return View(new List<Instrumento>());
+                }
+
+                var instrumentos = InstrumentoMapper
+                    .ConverterLista(resultado.Itens);
+
+                return View(instrumentos);
+            }
+            catch (HttpRequestException)
+            {
+                TempData["Erro"] = "Não foi possível carregar os instrumentos. Verifique se a API está funcionando.";
+
+                return View(new List<Instrumento>());
+            }
         }
+
 
         [Authorize(Roles = "ADMIN, Admin")]
         public IActionResult AdicionarInstrumentos()
