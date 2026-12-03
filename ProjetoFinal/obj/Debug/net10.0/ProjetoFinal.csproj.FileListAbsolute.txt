@@ -1223,7 +1223,6 @@ C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncomplet
 C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\nezrqnk58p-{0}-muycvpuwrr-muycvpuwrr.gz
 C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\v0zgfp0y55-{0}-87fc7y1x7t-87fc7y1x7t.gz
 C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
-C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\9q9b61tnuj-{0}-ziz6fpbfjq-ziz6fpbfjq.gz
 C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\1rj30zfct9-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\h86eptpixx-{0}-u9uofbv1rx-u9uofbv1rx.gz
 C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\3ixh0yj0pd-{0}-t1cqhe9u97-t1cqhe9u97.gz
@@ -1299,11 +1298,13 @@ C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncomplet
 C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\ProjetoFinal.pdb
 C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\ProjetoFinal.genruntimeconfig.cache
 C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\ref\ProjetoFinal.dll
-C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\9tl81vhfi0-{0}-tg840jod8u-tg840jod8u.gz
-C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\j9eh3dkt4u-{0}-4199xosgnh-4199xosgnh.gz
-C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\5rkene90iw-{0}-j2jxmufquh-j2jxmufquh.gz
 C:\Users\43100827856\Desktop\Projetofinal\ProjetoFinal\obj\Debug\net10.0\compressed\j9eh3dkt4u-{0}-6egjspk7ja-6egjspk7ja.gz
 C:\Users\43100827856\Desktop\Projetofinal\ProjetoFinal\obj\Debug\net10.0\compressed\5rkene90iw-{0}-l9lb2fkqlw-l9lb2fkqlw.gz
 C:\Users\43100827856\Desktop\Projetofinal\ProjetoFinal\obj\Debug\net10.0\compressed\9q9b61tnuj-{0}-lfmu6p7pqj-lfmu6p7pqj.gz
 C:\Users\43100827856\Desktop\Projetofinal\ProjetoFinal\obj\Debug\net10.0\compressed\5m1icmod13-{0}-ctp6vo4g4u-ctp6vo4g4u.gz
 C:\Users\43100827856\Desktop\Projetofinal\ProjetoFinal\obj\Debug\net10.0\compressed\9tl81vhfi0-{0}-kww39xqfc7-kww39xqfc7.gz
+C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\9q9b61tnuj-{0}-lfmu6p7pqj-lfmu6p7pqj.gz
+C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\j9eh3dkt4u-{0}-6egjspk7ja-6egjspk7ja.gz
+C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\5rkene90iw-{0}-l9lb2fkqlw-l9lb2fkqlw.gz
+C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\9tl81vhfi0-{0}-kww39xqfc7-kww39xqfc7.gz
+C:\Users\nori_\OneDrive\Área de Trabalho\Theo Workspace's\ProjetoFinalIncompleto\ProjetoFinal\obj\Debug\net10.0\compressed\5m1icmod13-{0}-98gmtealqc-98gmtealqc.gz

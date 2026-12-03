@@ -1,4 +1,6 @@
-﻿@{
+﻿@model ProjetoFinal.Models.ProdutoAdminViewModel
+
+@{
     ViewData["Title"] = "Produtos";
     Layout = null;
 }
@@ -6,57 +8,165 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="utf-8" />
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Eagle IM | Produtos</title>
-    <link rel="stylesheet" href="~/css/Admin.css" asp-append-version="true" />
+    <title>Produtos - Eagle IM</title>
+    <link rel="stylesheet" href="~/css/Admin.css" />
 </head>
 <body>
-    <aside class="sidebar">
-        <div class="logo">
-            <h2>EAGLE <span>IM</span></h2>
-            <p>PAINEL ADMINISTRATIVO</p>
-        </div>
-        <nav>
-            <a asp-action="Index">Dashboard</a>
-            <a class="active" asp-action="Produtos">Produtos</a>
-            <a asp-action="Categorias">Categorias</a>
-            <a asp-action="Clientes">Clientes</a>
-            <a asp-action="Pedidos">Pedidos</a>
-        </nav>
-        <div class="sidebar-footer">
-            <a asp-controller="Instrumentos" asp-action="Index">Voltar para a loja</a>
-        </div>
-    </aside>
 
-    <main class="main-content">
-        <header class="topbar">
-            <div>
-                <h1>Produtos</h1>
-                <p>Gerencie os instrumentos da sua loja.</p>
-            </div>
-            <div class="admin-profile">Administrador</div>
-        </header>
+    <div class="admin-container">
 
-        <section class="page-heading">
-            <div>
-                <h2>Catálogo de produtos</h2>
-                <p>Consulte e gerencie os produtos cadastrados.</p>
-            </div>
-            <button class="primary-button" type="button">+ Adicionar produto</button>
-        </section>
-
-        <section class="content-card">
-            <div class="table-header">
-                <h3>Todos os produtos</h3>
-                <input type="search" placeholder="Pesquisar produto..." />
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <h2>EAGLE <span>IM</span></h2>
+                <p>Painel administrativo</p>
             </div>
 
-            <div class="empty-state">
-                <h3>Nenhum produto exibido</h3>
-                <p>Quando conectarmos o painel ao cadastro de instrumentos, seus produtos aparecerão aqui.</p>
+            <nav class="sidebar-nav">
+                <a asp-controller="Admin" asp-action="Index">Dashboard</a>
+                <a asp-controller="Admin" asp-action="Produtos" class="active">Produtos</a>
+                <a asp-controller="Admin" asp-action="Categorias">Categorias</a>
+                <a asp-controller="Admin" asp-action="Clientes">Clientes</a>
+                <a asp-controller="Admin" asp-action="Pedidos">Pedidos</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a asp-controller="Home" asp-action="Index">Voltar à loja</a>
             </div>
-        </section>
-    </main>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="admin-header">
+                <div>
+                    <h1>Produtos</h1>
+                    <p>Gerencie os instrumentos da sua loja.</p>
+                </div>
+            </header>
+
+            <section class="page-heading">
+                <div>
+                    <h2>Catálogo de produtos</h2>
+                    <p>Visualize e gerencie os instrumentos cadastrados.</p>
+                </div>
+
+                <a asp-controller="Admin"
+                   asp-action="NovoProduto"
+                   class="btn-primary">
+                    + Adicionar produto
+                </a>
+            </section>
+
+            @if (TempData["Sucesso"] != null)
+            {
+                <div class="alert-success">
+                    @TempData["Sucesso"]
+                </div>
+            }
+
+            @if (TempData["Erro"] != null)
+            {
+                <div class="alert-error">
+                    @TempData["Erro"]
+                </div>
+            }
+
+            <section class="content-card">
+
+                <div class="content-card-header">
+                    <div>
+                        <h3>Todos os produtos</h3>
+                        <p>@Model.Instrumentos.Count instrumento(s) encontrado(s)</p>
+                    </div>
+
+                    <form asp-controller="Admin"
+                          asp-action="Produtos"
+                          method="get"
+                          class="search-form">
+
+                        <input type="text"
+                               name="busca"
+                               placeholder="Buscar produto..."
+                               value="@Context.Request.Query["busca"]" />
+
+                        <button type="submit">Buscar</button>
+                    </form>
+                </div>
+
+                @if (Model.Instrumentos.Any())
+                {
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Identificação</th>
+                                    <th>Produto</th>
+                                    <th>Categoria</th>
+                                    <th>Marca</th>
+                                    <th>Preço</th>
+                                    <th>Estoque</th>
+                                    <th>Ações</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                @foreach (var produto in Model.Instrumentos)
+                                {
+                                    <tr>
+                                        <td>@produto.Identificação</td>
+                                        <td>@produto.Nome</td>
+                                        <td>@produto.Categoria</td>
+                                        <td>@produto.Marca</td>
+                                        <td>@produto.Preco.ToString("C2")</td>
+                                        <td>@produto.Estoque</td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <a asp-controller="Admin"
+                                                   asp-action="EditarProduto"
+                                                   asp-route-id="@produto.Id"
+                                                   class="btn-edit">
+                                                    Editar
+                                                </a>
+
+                                                <form asp-controller="Admin"
+                                                      asp-action="ExcluirProduto"
+                                                      asp-route-id="@produto.Id"
+                                                      method="post"
+                                                      onsubmit="return confirm('Deseja realmente excluir este produto?');">
+
+                                                    @Html.AntiForgeryToken()
+
+                                                    <button type="submit" class="btn-delete">
+                                                        Excluir
+                                                    </button>
+                                                </form>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <div class="empty-state">
+                        <h3>Nenhum produto encontrado</h3>
+                        <p>Cadastre um instrumento para começar a preencher seu catálogo.</p>
+
+                        <a asp-controller="Admin"
+                           asp-action="NovoProduto"
+                           class="btn-primary">
+                            Adicionar primeiro produto
+                        </a>
+                    </div>
+                }
+
+            </section>
+
+        </main>
+    </div>
+
 </body>
 </html>

@@ -1,100 +1,120 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\",
+  "WorkspaceRootPath": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\views\\instrumentos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\instrumentos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\views\\admin\\clientes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\admin\\clientes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\controllers\\instrumentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\controllers\\instrumentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\models\\paginadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\models\\usuarioadmindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\models\\usuarioadmindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\models\\paginadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\models\\paginadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\services\\instrumentomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\services\\instrumentomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\views\\admin\\categoriaformulario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\admin\\categoriaformulario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\models\\instrumento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\models\\instrumento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\views\\admin\\categorias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\admin\\categorias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\services\\apitokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\services\\apitokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\models\\categoriaadminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\models\\categoriaadminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\views\\admin\\produtoformulario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\admin\\produtoformulario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\views\\admin\\produtos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\admin\\produtos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\models\\produtoadminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\models\\produtoadminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\views\\instrumentos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\instrumentos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\controllers\\instrumentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\controllers\\instrumentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\services\\instrumentomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\services\\instrumentomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\models\\instrumento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\models\\instrumento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\services\\apitokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\services\\apitokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\43100827856\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-ProjetoFinal-be76a999-e0cd-41af-95c1-1ddc6fa4e0cb\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\views\\admin\\pedidos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\views\\admin\\pedidos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\admin\\pedidos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\views\\admin\\produtos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\admin\\produtos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\views\\admin\\clientes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\admin\\clientes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\views\\admin\\categorias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\admin\\categorias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\views\\instrumentos\\instrumentopercussao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\views\\instrumentos\\instrumentopercussao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\instrumentos\\instrumentopercussao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\views\\instrumentos\\instrumentoteclas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\views\\instrumentos\\instrumentoteclas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\views\\instrumentos\\instrumentoteclas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\wwwroot\\css\\register.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\wwwroot\\css\\register.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\wwwroot\\css\\register.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\wwwroot\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\wwwroot\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\wwwroot\\css\\home.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\43100827856\\desktop\\projetofinal\\projetofinal\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|c:\\users\\nori_\\onedrive\\\u00E1rea de trabalho\\theo workspace\u0027s\\projetofinalincompleto\\projetofinal\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{1F736F92-CD19-7D14-666D-D6BA632ED92D}|ProjetoFinal\\ProjetoFinal.csproj|solutionrelative:projetofinal\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
@@ -105,52 +125,201 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "ProjetoFinal\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAC8BAAAAAAAAAAAcwEgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T11:13:00.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PaginadoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Models\\PaginadoDTO.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Models\\PaginadoDTO.cs",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Models\\PaginadoDTO.cs",
+              "RelativeToolTip": "ProjetoFinal\\Models\\PaginadoDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T12:03:02.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "ProjetoFinal\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAkwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T11:32:26.942Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Clientes.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\Clientes.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Admin\\Clientes.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\Clientes.cshtml",
+              "RelativeToolTip": "ProjetoFinal\\Views\\Admin\\Clientes.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAmwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T11:35:56.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioAdminDTO.cs",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Models\\UsuarioAdminDTO.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Models\\UsuarioAdminDTO.cs",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Models\\UsuarioAdminDTO.cs",
+              "RelativeToolTip": "ProjetoFinal\\Models\\UsuarioAdminDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T04:08:04.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoriaFormulario.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\CategoriaFormulario.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Admin\\CategoriaFormulario.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\CategoriaFormulario.cshtml",
+              "RelativeToolTip": "ProjetoFinal\\Views\\Admin\\CategoriaFormulario.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAADwv1UAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T03:45:46.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriaAdminViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Models\\CategoriaAdminViewModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Models\\CategoriaAdminViewModel.cs",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Models\\CategoriaAdminViewModel.cs",
+              "RelativeToolTip": "ProjetoFinal\\Models\\CategoriaAdminViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T03:41:46.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Services\\ApiService.cs",
+              "RelativeToolTip": "ProjetoFinal\\Services\\ApiService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAuwFMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T16:10:59.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Categorias.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\Categorias.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Admin\\Categorias.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\Categorias.cshtml",
+              "RelativeToolTip": "ProjetoFinal\\Views\\Admin\\Categorias.cshtml",
+              "ViewState": "AgIAAGUAAAAAAAAAAADwv30AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T11:34:32.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Admin.css",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\wwwroot\\css\\Admin.css",
+              "RelativeDocumentMoniker": "ProjetoFinal\\wwwroot\\css\\Admin.css",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\wwwroot\\css\\Admin.css",
+              "RelativeToolTip": "ProjetoFinal\\wwwroot\\css\\Admin.css",
+              "ViewState": "AgIAAHACAAAAAAAAAAAiwH8CAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-10-30T11:47:40.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Instrumentos\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Instrumentos\\Index.cshtml",
               "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Instrumentos\\Index.cshtml",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Instrumentos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Instrumentos\\Index.cshtml",
               "RelativeToolTip": "ProjetoFinal\\Views\\Instrumentos\\Index.cshtml",
-              "ViewState": "AgIAAMkAAAAAAAAAAAAAwOAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAAAOAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-26T12:01:00.588Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PaginadoDTO.cs",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Models\\PaginadoDTO.cs",
-              "RelativeDocumentMoniker": "ProjetoFinal\\Models\\PaginadoDTO.cs",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Models\\PaginadoDTO.cs",
-              "RelativeToolTip": "ProjetoFinal\\Models\\PaginadoDTO.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T12:03:02.577Z"
+              "DocumentIndex": 10,
+              "Title": "ProdutoFormulario.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\ProdutoFormulario.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Admin\\ProdutoFormulario.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\ProdutoFormulario.cshtml",
+              "RelativeToolTip": "ProjetoFinal\\Views\\Admin\\ProdutoFormulario.cshtml",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAiwI4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T02:59:28.973Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "InstrumentoMapper.cs",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Services\\InstrumentoMapper.cs",
-              "RelativeDocumentMoniker": "ProjetoFinal\\Services\\InstrumentoMapper.cs",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Services\\InstrumentoMapper.cs",
-              "RelativeToolTip": "ProjetoFinal\\Services\\InstrumentoMapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "ProdutoAdminViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Models\\ProdutoAdminViewModel.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Models\\ProdutoAdminViewModel.cs",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Models\\ProdutoAdminViewModel.cs",
+              "RelativeToolTip": "ProjetoFinal\\Models\\ProdutoAdminViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA5wCEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T11:54:38.217Z"
+              "WhenOpened": "2026-12-03T00:19:18.928Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 11,
+              "Title": "Produtos.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\Produtos.cshtml",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Admin\\Produtos.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\Produtos.cshtml",
+              "RelativeToolTip": "ProjetoFinal\\Views\\Admin\\Produtos.cshtml",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAgwKwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T11:33:35.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "Instrumento.cs",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Models\\Instrumento.cs",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Models\\Instrumento.cs",
               "RelativeDocumentMoniker": "ProjetoFinal\\Models\\Instrumento.cs",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Models\\Instrumento.cs",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Models\\Instrumento.cs",
               "RelativeToolTip": "ProjetoFinal\\Models\\Instrumento.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -158,11 +327,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 15,
+              "Title": "InstrumentoMapper.cs",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Services\\InstrumentoMapper.cs",
+              "RelativeDocumentMoniker": "ProjetoFinal\\Services\\InstrumentoMapper.cs",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Services\\InstrumentoMapper.cs",
+              "RelativeToolTip": "ProjetoFinal\\Services\\InstrumentoMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T11:54:38.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "InstrumentosController.cs",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Controllers\\InstrumentosController.cs",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Controllers\\InstrumentosController.cs",
               "RelativeDocumentMoniker": "ProjetoFinal\\Controllers\\InstrumentosController.cs",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Controllers\\InstrumentosController.cs",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Controllers\\InstrumentosController.cs",
               "RelativeToolTip": "ProjetoFinal\\Controllers\\InstrumentosController.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAgwDUAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -170,11 +351,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 17,
               "Title": "ApiTokenService.cs",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Services\\ApiTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Services\\ApiTokenService.cs",
               "RelativeDocumentMoniker": "ProjetoFinal\\Services\\ApiTokenService.cs",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Services\\ApiTokenService.cs",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Services\\ApiTokenService.cs",
               "RelativeToolTip": "ProjetoFinal\\Services\\ApiTokenService.cs",
               "ViewState": "AgIAADcAAAAAAAAAAAAkwF8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -182,35 +363,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 19,
               "Title": "secrets.json",
               "DocumentMoniker": "C:\\Users\\43100827856\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-ProjetoFinal-be76a999-e0cd-41af-95c1-1ddc6fa4e0cb\\secrets.json",
-              "RelativeDocumentMoniker": "..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-ProjetoFinal-be76a999-e0cd-41af-95c1-1ddc6fa4e0cb\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\43100827856\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-ProjetoFinal-be76a999-e0cd-41af-95c1-1ddc6fa4e0cb\\secrets.json",
               "ToolTip": "C:\\Users\\43100827856\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-ProjetoFinal-be76a999-e0cd-41af-95c1-1ddc6fa4e0cb\\secrets.json",
-              "RelativeToolTip": "..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-ProjetoFinal-be76a999-e0cd-41af-95c1-1ddc6fa4e0cb\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\43100827856\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-ProjetoFinal-be76a999-e0cd-41af-95c1-1ddc6fa4e0cb\\secrets.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-11-12T16:46:12.378Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ApiService.cs",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Services\\ApiService.cs",
-              "RelativeDocumentMoniker": "ProjetoFinal\\Services\\ApiService.cs",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Services\\ApiService.cs",
-              "RelativeToolTip": "ProjetoFinal\\Services\\ApiService.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAkwFIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-12T16:10:59.939Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "InstrumentoPercussao.cshtml",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Instrumentos\\InstrumentoPercussao.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Instrumentos\\InstrumentoPercussao.cshtml",
               "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Instrumentos\\InstrumentoPercussao.cshtml",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Instrumentos\\InstrumentoPercussao.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Instrumentos\\InstrumentoPercussao.cshtml",
               "RelativeToolTip": "ProjetoFinal\\Views\\Instrumentos\\InstrumentoPercussao.cshtml",
               "ViewState": "AgIAABcBAAAAAAAAAAAYwC8BAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -218,11 +387,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 22,
               "Title": "InstrumentoTeclas.cshtml",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Instrumentos\\InstrumentoTeclas.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Instrumentos\\InstrumentoTeclas.cshtml",
               "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Instrumentos\\InstrumentoTeclas.cshtml",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Instrumentos\\InstrumentoTeclas.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Instrumentos\\InstrumentoTeclas.cshtml",
               "RelativeToolTip": "ProjetoFinal\\Views\\Instrumentos\\InstrumentoTeclas.cshtml",
               "ViewState": "AgIAACsBAAAAAAAAAAAAwDoBAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -230,11 +399,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 18,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Program.cs",
               "RelativeDocumentMoniker": "ProjetoFinal\\Program.cs",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Program.cs",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Program.cs",
               "RelativeToolTip": "ProjetoFinal\\Program.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAkwCYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -242,23 +411,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Admin.css",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\wwwroot\\css\\Admin.css",
-              "RelativeDocumentMoniker": "ProjetoFinal\\wwwroot\\css\\Admin.css",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\wwwroot\\css\\Admin.css",
-              "RelativeToolTip": "ProjetoFinal\\wwwroot\\css\\Admin.css",
-              "ViewState": "AgIAAKIAAAAAAAAAAAAQwKwBAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-10-30T11:47:40.832Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 20,
               "Title": "Pedidos.cshtml",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Admin\\Pedidos.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\Pedidos.cshtml",
               "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Admin\\Pedidos.cshtml",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Admin\\Pedidos.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Views\\Admin\\Pedidos.cshtml",
               "RelativeToolTip": "ProjetoFinal\\Views\\Admin\\Pedidos.cshtml",
               "ViewState": "AgIAABUAAAAAAAAAAAAkwBsAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -266,71 +423,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Clientes.cshtml",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Admin\\Clientes.cshtml",
-              "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Admin\\Clientes.cshtml",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Admin\\Clientes.cshtml",
-              "RelativeToolTip": "ProjetoFinal\\Views\\Admin\\Clientes.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAkwD0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-30T11:35:56.631Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Categorias.cshtml",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Admin\\Categorias.cshtml",
-              "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Admin\\Categorias.cshtml",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Admin\\Categorias.cshtml",
-              "RelativeToolTip": "ProjetoFinal\\Views\\Admin\\Categorias.cshtml",
-              "ViewState": "AgIAABMAAAAAAAAAAAAkwDsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-30T11:34:32.844Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Produtos.cshtml",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Admin\\Produtos.cshtml",
-              "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Admin\\Produtos.cshtml",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Admin\\Produtos.cshtml",
-              "RelativeToolTip": "ProjetoFinal\\Views\\Admin\\Produtos.cshtml",
-              "ViewState": "AgIAABYAAAAAAAAAAAAkwD4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-30T11:33:35.381Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Admin\\Index.cshtml",
-              "RelativeDocumentMoniker": "ProjetoFinal\\Views\\Admin\\Index.cshtml",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Views\\Admin\\Index.cshtml",
-              "RelativeToolTip": "ProjetoFinal\\Views\\Admin\\Index.cshtml",
-              "ViewState": "AgIAADIAAAAAAAAAAAAkwFoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-30T11:32:26.942Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "AdminController.cs",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Controllers\\AdminController.cs",
-              "RelativeDocumentMoniker": "ProjetoFinal\\Controllers\\AdminController.cs",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Controllers\\AdminController.cs",
-              "RelativeToolTip": "ProjetoFinal\\Controllers\\AdminController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-30T11:13:00.93Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 23,
               "Title": "site.css",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\wwwroot\\css\\site.css",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "ProjetoFinal\\wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\wwwroot\\css\\site.css",
               "RelativeToolTip": "ProjetoFinal\\wwwroot\\css\\site.css",
               "ViewState": "AgIAAKMCAAAAAAAAAAAswOgDAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
@@ -338,11 +435,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 25,
               "Title": "Home.css",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\wwwroot\\css\\Home.css",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\wwwroot\\css\\Home.css",
               "RelativeDocumentMoniker": "ProjetoFinal\\wwwroot\\css\\Home.css",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\wwwroot\\css\\Home.css",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\wwwroot\\css\\Home.css",
               "RelativeToolTip": "ProjetoFinal\\wwwroot\\css\\Home.css",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
@@ -350,11 +447,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 24,
               "Title": "Register.css",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\wwwroot\\css\\Register.css",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\wwwroot\\css\\Register.css",
               "RelativeDocumentMoniker": "ProjetoFinal\\wwwroot\\css\\Register.css",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\wwwroot\\css\\Register.css",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\wwwroot\\css\\Register.css",
               "RelativeToolTip": "ProjetoFinal\\wwwroot\\css\\Register.css",
               "ViewState": "AgIAAGwCAAAAAAAAAAAgwHgCAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
@@ -362,11 +459,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 28,
               "Title": "Register.cshtml",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeToolTip": "ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "ViewState": "AgIAAFgBAAAAAAAAAAAkwJ4BAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -374,11 +471,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 27,
               "Title": "Login.css",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\wwwroot\\css\\Login.css",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\wwwroot\\css\\Login.css",
               "RelativeDocumentMoniker": "ProjetoFinal\\wwwroot\\css\\Login.css",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\wwwroot\\css\\Login.css",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\wwwroot\\css\\Login.css",
               "RelativeToolTip": "ProjetoFinal\\wwwroot\\css\\Login.css",
               "ViewState": "AgIAAHsCAAAAAAAAAAAwwJkCAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
@@ -386,11 +483,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 26,
               "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ToolTip": "C:\\Users\\43100827856\\Desktop\\Projetofinal\\ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\nori_\\OneDrive\\\u00C1rea de Trabalho\\Theo Workspace\u0027s\\ProjetoFinalIncompleto\\ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
               "RelativeToolTip": "ProjetoFinal\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
               "ViewState": "AgIAADUAAAAAAAAAAAAwwK0AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",

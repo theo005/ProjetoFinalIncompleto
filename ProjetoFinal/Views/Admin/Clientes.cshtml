@@ -1,4 +1,7 @@
-﻿@{
+﻿
+@model List<ProjetoFinal.Models.UsuarioAdminDTO>
+
+@{
     ViewData["Title"] = "Clientes";
     Layout = null;
 }
@@ -41,19 +44,66 @@
         <section class="page-heading">
             <div>
                 <h2>Base de clientes</h2>
-                <p>Visualize as informações dos clientes.</p>
+                <p>Visualize e gerencie os usuários cadastrados.</p>
             </div>
         </section>
 
+        @if (TempData["Sucesso"] != null)
+        {
+            <div class="alert alert-success">@TempData["Sucesso"]</div>
+        }
+
+        @if (TempData["Erro"] != null)
+        {
+            <div class="alert alert-error">@TempData["Erro"]</div>
+        }
+
         <section class="content-card">
             <div class="table-header">
-                <h3>Clientes cadastrados</h3>
-                <input type="search" placeholder="Pesquisar cliente..." />
+                <h3>Clientes cadastrados (@Model.Count)</h3>
             </div>
 
-            <div class="empty-state">
-                <h3>Nenhum cliente exibido</h3>
-                <p>Os usuários cadastrados aparecerão aqui quando conectarmos a página ao Identity.</p>
+            <div class="table-responsive">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Usuário</th>
+                            <th>E-mail</th>
+                            <th>CPF</th>
+                            <th>Cargo</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model.Any())
+                        {
+                            foreach (var cliente in Model)
+                            {
+                                <tr>
+                                    <td>@cliente.Nome</td>
+                                    <td>@cliente.NomeUsuario</td>
+                                    <td>@cliente.Email</td>
+                                    <td>@cliente.CPF</td>
+                                    <td>@cliente.Cargo</td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <a asp-action="EditarCliente"
+                                               asp-route-id="@cliente.Id"
+                                               class="btn-edit">Editar</a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="6">Nenhum cliente cadastrado.</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
             </div>
         </section>
     </main>

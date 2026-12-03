@@ -1,0 +1,94 @@
+﻿
+@model ProjetoFinal.Models.CategoriaAdminViewModel
+
+@{
+    ViewData["Title"] = Model.Id == Guid.Empty ? "Nova Categoria" : "Editar Categoria";
+    Layout = null;
+
+    bool editando = Model.Id != Guid.Empty;
+}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eagle IM | Categoria</title>
+    <link rel="stylesheet" href="~/css/Admin.css" asp-append-version="true" />
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo">
+            <h2>EAGLE <span>IM</span></h2>
+            <p>PAINEL ADMINISTRATIVO</p>
+        </div>
+
+        <nav>
+            <a asp-action="Index">Dashboard</a>
+            <a asp-action="Produtos">Produtos</a>
+            <a asp-action="Categorias" class="active">Categorias</a>
+            <a asp-action="Clientes">Clientes</a>
+            <a asp-action="Pedidos">Pedidos</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a asp-controller="Instrumentos" asp-action="Index">Voltar para a loja</a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>@(editando ? "Editar Categoria" : "Nova Categoria")</h1>
+                <p>Gerencie os departamentos musicais da Eagle IM.</p>
+            </div>
+            <div class="admin-profile">Administrador</div>
+        </header>
+
+        <section class="page-heading">
+            <div>
+                <h2>Informações da categoria</h2>
+                <p>Preencha os dados abaixo.</p>
+            </div>
+        </section>
+
+        @if (TempData["Erro"] != null)
+        {
+            <div class="alert alert-error">@TempData["Erro"]</div>
+        }
+
+        <section class="form-container">
+            <form asp-action="@(editando ? "EditarCategoria" : "NovaCategoria")"
+                  method="post">
+
+                @Html.AntiForgeryToken()
+
+                <input type="hidden" asp-for="Id" />
+
+                <div class="form-group">
+                    <label asp-for="Nome">Nome da categoria</label>
+                    <input asp-for="Nome"
+                           class="form-control"
+                           maxlength="15"
+                           placeholder="Ex: Cordas"
+                           required />
+                    <small>Máximo de 15 caracteres.</small>
+                    <span asp-validation-for="Nome"></span>
+                </div>
+
+                <div class="form-actions">
+                    <a asp-action="Categorias" class="btn-delete">Cancelar</a>
+                    <button type="submit" class="primary-button">
+                        @(editando ? "Salvar alterações" : "Cadastrar categoria")
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+</body>
+</html>

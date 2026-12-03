@@ -1,4 +1,7 @@
-﻿@{
+﻿
+@model ProjetoFinal.Models.CategoriaAdminViewModel
+
+@{
     ViewData["Title"] = "Categorias";
     Layout = null;
 }
@@ -12,11 +15,13 @@
     <link rel="stylesheet" href="~/css/Admin.css" asp-append-version="true" />
 </head>
 <body>
+
     <aside class="sidebar">
         <div class="logo">
             <h2>EAGLE <span>IM</span></h2>
             <p>PAINEL ADMINISTRATIVO</p>
         </div>
+
         <nav>
             <a asp-action="Index">Dashboard</a>
             <a asp-action="Produtos">Produtos</a>
@@ -24,17 +29,20 @@
             <a asp-action="Clientes">Clientes</a>
             <a asp-action="Pedidos">Pedidos</a>
         </nav>
+
         <div class="sidebar-footer">
             <a asp-controller="Instrumentos" asp-action="Index">Voltar para a loja</a>
         </div>
     </aside>
 
     <main class="main-content">
+
         <header class="topbar">
             <div>
                 <h1>Categorias</h1>
                 <p>Organize os departamentos da Eagle IM.</p>
             </div>
+
             <div class="admin-profile">Administrador</div>
         </header>
 
@@ -43,17 +51,75 @@
                 <h2>Departamentos musicais</h2>
                 <p>Gerencie as categorias disponíveis na loja.</p>
             </div>
-            <button class="primary-button" type="button">+ Nova categoria</button>
+
+            <a asp-action="NovaCategoria" class="primary-button">
+                + Nova categoria
+            </a>
         </section>
 
+        @if (TempData["Sucesso"] != null)
+        {
+            <div class="alert-success">
+                @TempData["Sucesso"]
+            </div>
+        }
+
+        @if (TempData["Erro"] != null)
+        {
+            <div class="alert-error">
+                @TempData["Erro"]
+            </div>
+        }
+
         <section class="category-grid">
-            <article class="category-card"><h3>Órgãos</h3><p>Instrumentos da categoria de órgãos.</p></article>
-            <article class="category-card"><h3>Madeiras</h3><p>Instrumentos de sopro de madeira.</p></article>
-            <article class="category-card"><h3>Metais</h3><p>Instrumentos de sopro de metal.</p></article>
-            <article class="category-card"><h3>Cordas</h3><p>Instrumentos de cordas.</p></article>
-            <article class="category-card"><h3>Teclas</h3><p>Instrumentos de teclado.</p></article>
-            <article class="category-card"><h3>Percussão</h3><p>Instrumentos de percussão.</p></article>
+
+            @if (Model.Categorias.Any())
+            {
+                @foreach (var categoria in Model.Categorias)
+                {
+                    <article class="category-card">
+
+                        <h3>@categoria.Nome</h3>
+
+                        <p>Categoria de instrumentos musicais.</p>
+
+                        <div class="action-buttons">
+
+                            <a asp-action="EditarCategoria"
+                               asp-route-id="@categoria.Id"
+                               class="btn-edit">
+                                Editar
+                            </a>
+
+                            <form asp-action="ExcluirCategoria"
+                                  asp-route-id="@categoria.Id"
+                                  method="post"
+                                  onsubmit="return confirm('Deseja realmente excluir esta categoria?');">
+
+                                @Html.AntiForgeryToken()
+
+                                <button type="submit" class="btn-delete">
+                                    Excluir
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </article>
+                }
+            }
+            else
+            {
+                <div class="empty-state">
+                    <h3>Nenhuma categoria cadastrada</h3>
+                    <p>Cadastre uma categoria para organizar seus instrumentos.</p>
+                </div>
+            }
+
         </section>
+
     </main>
+
 </body>
 </html>

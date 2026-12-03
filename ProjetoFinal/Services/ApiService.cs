@@ -68,6 +68,30 @@ namespace ProjetoFinal.Services
 
             response.EnsureSuccessStatusCode();
 
+            if (response.StatusCode == System.Net.HttpStatusCode.NoContent ||
+                response.Content.Headers.ContentLength == 0)
+            {
+                return default;
+            }
+
+            return await response.Content.ReadFromJsonAsync<TResponse>();
+        }
+
+        public async Task<TResponse?> PatchAsync<TRequest, TResponse>(
+            string endpoint,
+            TRequest dados)
+        {
+            using var response = await EnviarAsync(
+                HttpMethod.Patch, endpoint, dados);
+
+            response.EnsureSuccessStatusCode();
+
+            if (response.StatusCode == System.Net.HttpStatusCode.NoContent ||
+                response.Content.Headers.ContentLength == 0)
+            {
+                return default;
+            }
+
             return await response.Content.ReadFromJsonAsync<TResponse>();
         }
 
